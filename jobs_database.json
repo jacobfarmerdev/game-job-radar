@@ -1,7 +1,49 @@
 {
-  "last_scraped": "2026-11-28 12:54 UTC",
-  "total_jobs": 100,
+  "last_scraped": "2026-11-28 21:41 UTC",
+  "total_jobs": 103,
   "jobs": [
+    {
+      "id": "a31dbf50776e",
+      "title": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere",
+      "company": "Work With Indies",
+      "location": "Remote / Check Listing",
+      "category": "Tech & Systems Design",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Godot",
+      "url": "https://www.workwithindies.com/careers/shroomychrist-game-programmer-godot",
+      "date_updated": "2026-11-28 21:41 UTC",
+      "raw_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "source": "Work With Indies"
+    },
+    {
+      "id": "d65313b24f98",
+      "title": "Bebo's Dev House is hiring a Narrative Designer to work from Anywhere",
+      "company": "Work With Indies",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Mid / Standard",
+      "job_type": "Part-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://www.workwithindies.com/careers/bebos-dev-house-narrative-designer",
+      "date_updated": "2026-11-28 21:41 UTC",
+      "raw_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "source": "Work With Indies"
+    },
+    {
+      "id": "9eaa4dbd6946",
+      "title": "Software Engineer for Superconducting Magnets (TE-MSC-MQA-2026-266-GRAE) at CERN",
+      "company": "CERN",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/cern/jobs/software-engineer-for-superconducting-magnets-temscmqa2026266grae-890397",
+      "date_updated": "2026-11-28 21:41 UTC",
+      "raw_date": "Sat, 28 Nov 2026 07:07:32 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "7dfbbed1ce6d",
       "title": "QA Engineer | DSI Corporate at Natixis Corporate & Investment Banking",
