@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-01 06:45 UTC",
-  "total_jobs": 110,
+  "last_scraped": "2026-12-02 05:43 UTC",
+  "total_jobs": 111,
   "jobs": [
+    {
+      "id": "79c7ca156716",
+      "title": "Quality Assurance Engineer at Brainlab",
+      "company": "Brainlab",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/brainlab/jobs/quality-assurance-engineer-890869",
+      "date_updated": "2026-12-02 05:43 UTC",
+      "raw_date": "Tue, 01 Dec 2026 00:50:20 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "a5fd3f4d8ae9",
       "title": "Jestr is hiring a Product Designer to work from North America",
