@@ -1,7 +1,49 @@
 {
-  "last_scraped": "2026-12-04 06:49 UTC",
-  "total_jobs": 121,
+  "last_scraped": "2026-12-04 16:55 UTC",
+  "total_jobs": 124,
   "jobs": [
+    {
+      "id": "3d4b79f2f10a",
+      "title": "Registered Nurse (RN) Medicare Quality Assurance Reviewer at Clover Health",
+      "company": "Clover Health",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/clover-health/jobs/registered-nurse-rn-medicare-quality-assurance-reviewer-893792",
+      "date_updated": "2026-12-04 16:55 UTC",
+      "raw_date": "Fri, 04 Dec 2026 08:51:43 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "dbfb5f394611",
+      "title": "J-CPT-11838 Quality Assurance Confirming Virtual Assistant at 20four7VA",
+      "company": "20four7VA",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/20four7va/jobs/jcpt11838-quality-assurance-confirming-virtual-assistant-893772",
+      "date_updated": "2026-12-04 16:55 UTC",
+      "raw_date": "Fri, 04 Dec 2026 08:10:06 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "760091d88aa7",
+      "title": "QA Engineer at NiCE",
+      "company": "NiCE",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/nice/jobs/qa-engineer-893738",
+      "date_updated": "2026-12-04 16:55 UTC",
+      "raw_date": "Fri, 04 Dec 2026 06:58:20 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "c96648457d06",
       "title": "Embedded QA at Gameloft",
