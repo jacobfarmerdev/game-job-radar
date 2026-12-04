@@ -1,7 +1,49 @@
 {
-  "last_scraped": "2026-12-03 07:01 UTC",
-  "total_jobs": 118,
+  "last_scraped": "2026-12-04 06:49 UTC",
+  "total_jobs": 121,
   "jobs": [
+    {
+      "id": "c96648457d06",
+      "title": "Embedded QA at Gameloft",
+      "company": "Gameloft",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unreal Engine",
+      "url": "https://remotefirstjobs.com/companies/gameloft/jobs/embedded-qa-892913",
+      "date_updated": "2026-12-04 06:49 UTC",
+      "raw_date": "Thu, 03 Dec 2026 11:15:12 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "060a6bb9a6f8",
+      "title": "QA Engineer - Hybrid working model, 100%, Ho Chi Minh City at SMG Swiss Marketplace Group",
+      "company": "SMG Swiss Marketplace Group",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/smg-swiss-marketplace-group/jobs/qa-engineer-hybrid-working-model-100-ho-chi-minh-city-892839",
+      "date_updated": "2026-12-04 06:49 UTC",
+      "raw_date": "Thu, 03 Dec 2026 09:03:22 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "a61af4159dd7",
+      "title": "Product Designer I at Smartsheet",
+      "company": "Smartsheet",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/smartsheet/jobs/product-designer-i-893261",
+      "date_updated": "2026-12-04 06:49 UTC",
+      "raw_date": "Thu, 03 Dec 2026 19:58:45 +0000",
+      "source": "RemoteFirst Entry-Level"
+    },
     {
       "id": "b25d14c57347",
       "title": "Quality Assurance Specialist at SanMar",
