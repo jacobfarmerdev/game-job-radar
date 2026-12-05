@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-04 16:55 UTC",
-  "total_jobs": 124,
+  "last_scraped": "2026-12-05 00:53 UTC",
+  "total_jobs": 125,
   "jobs": [
+    {
+      "id": "ba8d3e2156a3",
+      "title": "Junior Designer - Thinkingbox at Thinkingbox",
+      "company": "Thinkingbox",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/thinkingbox/jobs/junior-designer-thinkingbox-894003",
+      "date_updated": "2026-12-05 00:53 UTC",
+      "raw_date": "Fri, 04 Dec 2026 15:32:44 +0000",
+      "source": "RemoteFirst Entry-Level"
+    },
     {
       "id": "3d4b79f2f10a",
       "title": "Registered Nurse (RN) Medicare Quality Assurance Reviewer at Clover Health",
