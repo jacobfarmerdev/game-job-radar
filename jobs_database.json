@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-05 10:36 UTC",
-  "total_jobs": 127,
+  "last_scraped": "2026-12-05 20:22 UTC",
+  "total_jobs": 128,
   "jobs": [
+    {
+      "id": "34f8767052c6",
+      "title": "Junior Designer at Litify",
+      "company": "Litify",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/litify/jobs/junior-designer-894441",
+      "date_updated": "2026-12-05 20:22 UTC",
+      "raw_date": "Sat, 05 Dec 2026 03:59:46 +0000",
+      "source": "RemoteFirst Entry-Level"
+    },
     {
       "id": "3c447146e207",
       "title": "QA Testers wanted in Qatar! at Tester Work",
