@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-05 20:22 UTC",
-  "total_jobs": 128,
+  "last_scraped": "2026-12-06 03:11 UTC",
+  "total_jobs": 129,
   "jobs": [
+    {
+      "id": "6bd6ea451d05",
+      "title": "Quality Assurance Tester (Temporary Assignment) at ARETUM",
+      "company": "ARETUM",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/aretum/jobs/quality-assurance-tester-temporary-assignment-894721",
+      "date_updated": "2026-12-06 03:11 UTC",
+      "raw_date": "Sat, 05 Dec 2026 16:04:18 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "34f8767052c6",
       "title": "Junior Designer at Litify",
