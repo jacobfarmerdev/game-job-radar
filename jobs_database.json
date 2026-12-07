@@ -1,6 +1,6 @@
 {
-  "last_scraped": "2026-12-07 03:23 UTC",
-  "total_jobs": 129,
+  "last_scraped": "2026-12-07 15:05 UTC",
+  "total_jobs": 130,
   "jobs": [
     {
       "id": "6bd6ea451d05",
@@ -15,6 +15,20 @@
       "date_updated": "2026-12-06 03:11 UTC",
       "raw_date": "Sat, 05 Dec 2026 16:04:18 +0000",
       "source": "RemoteFirst QA"
+    },
+    {
+      "id": "cfea9b817b83",
+      "title": "Game Designer - Unpublished R&D Product",
+      "company": "Riot Games",
+      "location": "Guangzhou, China",
+      "category": "Level & Game Design",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://www.riotgames.com/en/work-with-us/job/7674322?gh_jid=7674322",
+      "date_updated": "2026-12-06",
+      "raw_date": "2026-12-06",
+      "source": "Riot Games (Direct ATS)"
     },
     {
       "id": "34f8767052c6",
