@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-08 04:58 UTC",
-  "total_jobs": 132,
+  "last_scraped": "2026-12-08 18:09 UTC",
+  "total_jobs": 134,
   "jobs": [
+    {
+      "id": "d1b3a7a94569",
+      "title": "Plumeria Studio is hiring a  Game Designer to work from Anywhere",
+      "company": "Work With Indies",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Proprietary / Any",
+      "url": "https://www.workwithindies.com/careers/plumeria-studio-game-designer",
+      "date_updated": "2026-12-08 18:09 UTC",
+      "raw_date": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "source": "Work With Indies"
+    },
+    {
+      "id": "05cc89c61899",
+      "title": "QA & Training Supervisor at Pavago",
+      "company": "Pavago",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/pavago/jobs/qa-training-supervisor-895321",
+      "date_updated": "2026-12-08 18:09 UTC",
+      "raw_date": "Tue, 08 Dec 2026 08:42:33 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "82d17a662134",
       "title": "8th Flame Studios is hiring a Combat Designer to work from ET \u00b1\u00a06 hours",
