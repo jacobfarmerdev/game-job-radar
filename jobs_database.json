@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-09 17:50 UTC",
-  "total_jobs": 143,
+  "last_scraped": "2026-12-10 07:33 UTC",
+  "total_jobs": 144,
   "jobs": [
+    {
+      "id": "1efc758cff82",
+      "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) US/CAN REMOTE at Sutherland",
+      "company": "Sutherland",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/sutherland/jobs/quality-assurance-engineer-forward-deployed-agentic-ai-uscan-remote-896427",
+      "date_updated": "2026-12-10 07:33 UTC",
+      "raw_date": "Wed, 09 Dec 2026 16:40:36 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "3ea4dcc70fb9",
       "title": "QA Testers wanted in Liechtenstein! at Tester Work",
