@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-10 07:33 UTC",
-  "total_jobs": 144,
+  "last_scraped": "2026-12-11 01:28 UTC",
+  "total_jobs": 146,
   "jobs": [
+    {
+      "id": "0eb99c57191c",
+      "title": "Quality Assurance Manager at PlanetArt",
+      "company": "PlanetArt",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/planetart/jobs/quality-assurance-manager-897036",
+      "date_updated": "2026-12-11 01:28 UTC",
+      "raw_date": "Thu, 10 Dec 2026 10:33:00 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "1fbfc1e0c15d",
+      "title": "QA Automation Engineer at PairSoft",
+      "company": "PairSoft",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/pairsoft/jobs/qa-automation-engineer-896992",
+      "date_updated": "2026-12-11 01:28 UTC",
+      "raw_date": "Thu, 10 Dec 2026 09:20:39 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "1efc758cff82",
       "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) US/CAN REMOTE at Sutherland",
