@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-13 01:57 UTC",
-  "total_jobs": 152,
+  "last_scraped": "2026-12-13 15:53 UTC",
+  "total_jobs": 153,
   "jobs": [
+    {
+      "id": "80b016916a51",
+      "title": "Quality Assurance Engineer at Trella Health",
+      "company": "Trella Health",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/trella-health/jobs/quality-assurance-engineer-898802",
+      "date_updated": "2026-12-13 15:53 UTC",
+      "raw_date": "Sun, 13 Dec 2026 02:10:18 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "9ddbb893d551",
       "title": "[HELLOCONNECT] FSQA Coordinator at HelloFresh",
