@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-13 15:53 UTC",
-  "total_jobs": 153,
+  "last_scraped": "2026-12-14 06:22 UTC",
+  "total_jobs": 154,
   "jobs": [
+    {
+      "id": "442989bb85e9",
+      "title": "MEP Quality Assurance Agent at Budderfly",
+      "company": "Budderfly",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/budderfly/jobs/mep-quality-assurance-agent-898830",
+      "date_updated": "2026-12-14 06:22 UTC",
+      "raw_date": "Sun, 13 Dec 2026 14:31:01 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "80b016916a51",
       "title": "Quality Assurance Engineer at Trella Health",
