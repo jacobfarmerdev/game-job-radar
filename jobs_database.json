@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-15 04:59 UTC",
-  "total_jobs": 154,
+  "last_scraped": "2026-12-16 02:13 UTC",
+  "total_jobs": 156,
   "jobs": [
+    {
+      "id": "5246553b6316",
+      "title": "Software QA Engineer at Cricut",
+      "company": "Cricut",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/cricut/jobs/software-qa-engineer-900000",
+      "date_updated": "2026-12-16 02:13 UTC",
+      "raw_date": "Tue, 15 Dec 2026 18:15:43 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "3e4efaa9e2bf",
+      "title": "QA Engineer at Audinate",
+      "company": "Audinate",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/audinate/jobs/qa-engineer-899534",
+      "date_updated": "2026-12-16 02:13 UTC",
+      "raw_date": "Tue, 15 Dec 2026 03:28:47 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "442989bb85e9",
       "title": "MEP Quality Assurance Agent at Budderfly",
