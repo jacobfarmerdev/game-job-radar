@@ -1,7 +1,49 @@
 {
-  "last_scraped": "2026-12-16 02:13 UTC",
-  "total_jobs": 156,
+  "last_scraped": "2026-12-16 13:27 UTC",
+  "total_jobs": 159,
   "jobs": [
+    {
+      "id": "c4e6cc6078e7",
+      "title": "Software Quality Assurance Engineer at Lawrence Livermore National Laboratory",
+      "company": "Lawrence Livermore National Laboratory",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/lawrence-livermore-national-laboratory/jobs/software-quality-assurance-engineer-900321",
+      "date_updated": "2026-12-16 13:27 UTC",
+      "raw_date": "Wed, 16 Dec 2026 02:52:30 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "92792bde468f",
+      "title": "Quality Assurance Engineer at FOLX Health",
+      "company": "FOLX Health",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/folx-health/jobs/quality-assurance-engineer-900273",
+      "date_updated": "2026-12-16 13:27 UTC",
+      "raw_date": "Wed, 16 Dec 2026 01:50:39 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "4939faa93155",
+      "title": "Associate Designer at OLIPOP",
+      "company": "OLIPOP",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/olipop-pbc/jobs/associate-designer-900162",
+      "date_updated": "2026-12-16 13:27 UTC",
+      "raw_date": "Tue, 15 Dec 2026 23:12:41 +0000",
+      "source": "RemoteFirst Entry-Level"
+    },
     {
       "id": "5246553b6316",
       "title": "Software QA Engineer at Cricut",
