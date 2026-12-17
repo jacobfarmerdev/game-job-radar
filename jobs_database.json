@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-17 17:53 UTC",
-  "total_jobs": 165,
+  "last_scraped": "2026-12-17 21:59 UTC",
+  "total_jobs": 166,
   "jobs": [
+    {
+      "id": "9877fe564264",
+      "title": "QA Engineer at Newsweek",
+      "company": "Newsweek",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/newsweek/jobs/qa-engineer-901585",
+      "date_updated": "2026-12-17 21:59 UTC",
+      "raw_date": "Thu, 17 Dec 2026 11:40:03 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "a3055605ceed",
       "title": "QA Testers wanted in the United Arab Emirates! at Tester Work",
