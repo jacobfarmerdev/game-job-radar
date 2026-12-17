@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-17 02:18 UTC",
-  "total_jobs": 163,
+  "last_scraped": "2026-12-17 10:54 UTC",
+  "total_jobs": 165,
   "jobs": [
+    {
+      "id": "a3055605ceed",
+      "title": "QA Testers wanted in the United Arab Emirates! at Tester Work",
+      "company": "Tester Work",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/tester-work/jobs/qa-testers-wanted-in-the-united-arab-emirates-901302",
+      "date_updated": "2026-12-17 10:54 UTC",
+      "raw_date": "Thu, 17 Dec 2026 03:20:46 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "92a439d941db",
+      "title": "QA Testers wanted in Singapore! at Tester Work",
+      "company": "Tester Work",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/tester-work/jobs/qa-testers-wanted-in-singapore-901300",
+      "date_updated": "2026-12-17 10:54 UTC",
+      "raw_date": "Thu, 17 Dec 2026 03:19:04 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "2d2ba89c286a",
       "title": "QA Engineer (Hybrid) at Rewards Network",
