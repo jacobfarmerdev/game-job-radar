@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-18 01:27 UTC",
-  "total_jobs": 166,
+  "last_scraped": "2026-12-18 08:06 UTC",
+  "total_jobs": 167,
   "jobs": [
+    {
+      "id": "738c45da0e6c",
+      "title": "Consultant - Compliance Quality Assurance at Nium",
+      "company": "Nium",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/nium/jobs/consultant-compliance-quality-assurance-901920",
+      "date_updated": "2026-12-18 08:06 UTC",
+      "raw_date": "Thu, 17 Dec 2026 21:34:55 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "9877fe564264",
       "title": "QA Engineer at Newsweek",
