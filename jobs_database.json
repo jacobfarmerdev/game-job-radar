@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-18 14:57 UTC",
-  "total_jobs": 167,
+  "last_scraped": "2026-12-18 20:28 UTC",
+  "total_jobs": 169,
   "jobs": [
+    {
+      "id": "3c53e9d19726",
+      "title": "AI-Augmented QA Engineer at Pavago",
+      "company": "Pavago",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/pavago/jobs/aiaugmented-qa-engineer-902357",
+      "date_updated": "2026-12-18 20:28 UTC",
+      "raw_date": "Fri, 18 Dec 2026 10:17:32 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "59d632683e1f",
+      "title": "Junior Cinematic Designer (contract) at CD PROJEKT SA",
+      "company": "CD PROJEKT SA",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Contract",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/cd-projekt-sa/jobs/junior-cinematic-designer-contract-902474",
+      "date_updated": "2026-12-18 20:28 UTC",
+      "raw_date": "Fri, 18 Dec 2026 13:26:12 +0000",
+      "source": "RemoteFirst Entry-Level"
+    },
     {
       "id": "738c45da0e6c",
       "title": "Consultant - Compliance Quality Assurance at Nium",
