@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-19 14:03 UTC",
-  "total_jobs": 170,
+  "last_scraped": "2026-12-19 18:20 UTC",
+  "total_jobs": 172,
   "jobs": [
+    {
+      "id": "91b25d9cebe8",
+      "title": "QA Testers wanted in Uruguay at Tester Work",
+      "company": "Tester Work",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Contract",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/tester-work/jobs/qa-testers-wanted-in-uruguay-903167",
+      "date_updated": "2026-12-19 18:20 UTC",
+      "raw_date": "Sat, 19 Dec 2026 11:16:01 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "fddec5bd190f",
+      "title": "Financial Crimes Quality Assurance (QA) Analyst II at Pathward",
+      "company": "Pathward",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/pathward/jobs/financial-crimes-quality-assurance-qa-analyst-ii-903098",
+      "date_updated": "2026-12-19 18:20 UTC",
+      "raw_date": "Sat, 19 Dec 2026 09:20:38 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "7b809f34f87e",
       "title": "Perfect Garbage is hiring a UI / UX Designer (Technical) to work from NA, SA, or EU",
