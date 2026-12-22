@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-22 08:46 UTC",
-  "total_jobs": 173,
+  "last_scraped": "2026-12-22 17:31 UTC",
+  "total_jobs": 175,
   "jobs": [
+    {
+      "id": "2603ca2097cb",
+      "title": "Manager, Quality Assurance at Singular Genomics",
+      "company": "Singular Genomics",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/singular-genomics/jobs/manager-quality-assurance-904219",
+      "date_updated": "2026-12-22 17:31 UTC",
+      "raw_date": "Tue, 22 Dec 2026 10:39:08 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "925ccf9dab5c",
+      "title": "Quality Assurance Specialist at Singular Genomics",
+      "company": "Singular Genomics",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/singular-genomics/jobs/quality-assurance-specialist-904218",
+      "date_updated": "2026-12-22 17:31 UTC",
+      "raw_date": "Tue, 22 Dec 2026 10:38:52 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "d1e8a58a01af",
       "title": "Development QA II at Crystal Dynamics",
