@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-22 22:58 UTC",
-  "total_jobs": 175,
+  "last_scraped": "2026-12-23 05:51 UTC",
+  "total_jobs": 176,
   "jobs": [
+    {
+      "id": "f1a8ca573506",
+      "title": "Manager, Quality Assurance Operations at BridgeBio",
+      "company": "BridgeBio",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/bridgebio/jobs/manager-quality-assurance-operations-904737",
+      "date_updated": "2026-12-23 05:51 UTC",
+      "raw_date": "Tue, 22 Dec 2026 23:04:45 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "2603ca2097cb",
       "title": "Manager, Quality Assurance at Singular Genomics",
