@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-23 05:51 UTC",
-  "total_jobs": 176,
+  "last_scraped": "2026-12-23 13:37 UTC",
+  "total_jobs": 177,
   "jobs": [
+    {
+      "id": "26624aa748cc",
+      "title": "Training & Quality Assurance Manager at Twin Health",
+      "company": "Twin Health",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/twin-health/jobs/training-quality-assurance-manager-904883",
+      "date_updated": "2026-12-23 13:37 UTC",
+      "raw_date": "Wed, 23 Dec 2026 04:22:42 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "f1a8ca573506",
       "title": "Manager, Quality Assurance Operations at BridgeBio",
