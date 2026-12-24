@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-24 13:42 UTC",
-  "total_jobs": 180,
+  "last_scraped": "2026-12-24 19:56 UTC",
+  "total_jobs": 181,
   "jobs": [
+    {
+      "id": "b944842efcb7",
+      "title": "Presentation Designer (Google Slides): Freelance AI Project at Mindrift",
+      "company": "Mindrift",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Contract",
+      "engine": "Unity",
+      "url": "https://remotefirstjobs.com/companies/mindrift/jobs/presentation-designer-google-slides-freelance-ai-project-905676",
+      "date_updated": "2026-12-24 19:56 UTC",
+      "raw_date": "Thu, 24 Dec 2026 09:56:35 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "a228d11e40b1",
       "title": "Presentation Designer (Google Slides): AI Evaluation Expert at Mindrift",
