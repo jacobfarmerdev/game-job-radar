@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-26 18:48 UTC",
-  "total_jobs": 182,
+  "last_scraped": "2026-12-26 23:37 UTC",
+  "total_jobs": 184,
   "jobs": [
+    {
+      "id": "cc22df05a7fa",
+      "title": "Quality Assurance Engineer at Care Access",
+      "company": "Care Access",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/care-access/jobs/quality-assurance-engineer-906646",
+      "date_updated": "2026-12-26 23:37 UTC",
+      "raw_date": "Sat, 26 Dec 2026 15:50:57 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "b1c4990ae984",
+      "title": "Entry Level Architecture Designer at LPA, Inc.",
+      "company": "LPA, Inc.",
+      "location": "Remote / Check Listing",
+      "category": "Level & Game Design",
+      "experience_level": "Entry / Associate",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/lpa-inc/jobs/entry-level-architecture-designer-906671",
+      "date_updated": "2026-12-26 23:37 UTC",
+      "raw_date": "Sat, 26 Dec 2026 15:59:01 +0000",
+      "source": "RemoteFirst Entry-Level"
+    },
     {
       "id": "13ff8b7c3599",
       "title": "Junior Software QA Tester - Contingent at ARETUM",
