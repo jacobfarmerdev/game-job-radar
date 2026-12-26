@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-25 23:54 UTC",
-  "total_jobs": 181,
+  "last_scraped": "2026-12-26 05:43 UTC",
+  "total_jobs": 182,
   "jobs": [
+    {
+      "id": "13ff8b7c3599",
+      "title": "Junior Software QA Tester - Contingent at ARETUM",
+      "company": "ARETUM",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Entry / Associate",
+      "job_type": "Contract",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/aretum/jobs/junior-software-qa-tester-contingent-906115",
+      "date_updated": "2026-12-26 05:43 UTC",
+      "raw_date": "Fri, 25 Dec 2026 17:19:28 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "b944842efcb7",
       "title": "Presentation Designer (Google Slides): Freelance AI Project at Mindrift",
