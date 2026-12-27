@@ -1,7 +1,21 @@
 {
-  "last_scraped": "2026-12-26 23:37 UTC",
-  "total_jobs": 184,
+  "last_scraped": "2026-12-27 05:33 UTC",
+  "total_jobs": 185,
   "jobs": [
+    {
+      "id": "960dfaf2492a",
+      "title": "Quality Assurance Specialist (ITS13) Custom Computer Programming Services at ProSidian Consulting",
+      "company": "ProSidian Consulting",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/prosidian-consulting/jobs/quality-assurance-specialist-its13-custom-computer-programming-services-906954",
+      "date_updated": "2026-12-27 05:33 UTC",
+      "raw_date": "Sat, 26 Dec 2026 20:22:30 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "cc22df05a7fa",
       "title": "Quality Assurance Engineer at Care Access",
