@@ -1,7 +1,35 @@
 {
-  "last_scraped": "2026-12-29 23:29 UTC",
-  "total_jobs": 197,
+  "last_scraped": "2026-12-30 06:06 UTC",
+  "total_jobs": 199,
   "jobs": [
+    {
+      "id": "c9cecc5683c2",
+      "title": "Global Operations and Quality Support for Quality Assurance (m/f/div.) at Bosch",
+      "company": "Bosch",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/bosch/jobs/global-operations-and-quality-support-for-quality-assurance-mfdiv-911039",
+      "date_updated": "2026-12-30 06:06 UTC",
+      "raw_date": "Tue, 29 Dec 2026 20:27:01 +0000",
+      "source": "RemoteFirst QA"
+    },
+    {
+      "id": "a760e8affb70",
+      "title": "Global Operations and Quality Support for Quality Assurance (m/f/div.) at Bosch",
+      "company": "Bosch",
+      "location": "Remote / Check Listing",
+      "category": "QA & Playtesting",
+      "experience_level": "Mid / Standard",
+      "job_type": "Full-Time",
+      "engine": "Proprietary / Any",
+      "url": "https://remotefirstjobs.com/companies/bosch/jobs/global-operations-and-quality-support-for-quality-assurance-mfdiv-911034",
+      "date_updated": "2026-12-30 06:06 UTC",
+      "raw_date": "Tue, 29 Dec 2026 20:24:58 +0000",
+      "source": "RemoteFirst QA"
+    },
     {
       "id": "0a8d99ab47a7",
       "title": "Friday Sundae is hiring a Junior Games QA Tester to work from GMT \u00b1 2 hours",
